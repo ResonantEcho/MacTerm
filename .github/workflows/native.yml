@@ -1,0 +1,22 @@
+name: Native macOS
+on:
+  push:
+    branches: [development/native]
+  pull_request:
+    branches: [development/native]
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: macos-15
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: Native
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: swift --version
+      - run: swift test
+      - run: swift build -c release
