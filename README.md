@@ -1,3 +1,11 @@
+# MacTerm native development
+
+This branch contains the Swift prototype in [Native](Native). Start with the [engineering handoff](docs/HANDOFF.md) for current capabilities, verification and architecture decisions. The native app currently edits machine profiles. SSH and SFTP run from the terminal. Embedded sessions are pending.
+
+The Electron source and earlier notes below are preserved for reference. The [original beta](https://github.com/ResonantEcho/MacTerm/tree/9c1e16f05d9277790c77ce4cf1f533481d99c44a) uses a fixed vault key, lacks SSH host verification and defaults to ignoring RDP certificates. Avoid using real credentials in the beta.
+
+## Legacy Electron README
+
 # MacTerm
 
 > A MobaXterm-inspired SSH, RDP, and VNC connection manager for macOS — built with Electron and React.
